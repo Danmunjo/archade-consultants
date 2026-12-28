@@ -1,0 +1,109 @@
+ARCHADE CONSULTANTS
+
+Personal Architectural Portfolio of Ian Mwiki Murugi
+
+Designing Spaces. Creating Possibilities.
+
+Welcome to the official portfolio repository of Ian Mwiki Murugi, founder of ARCHADE CONSULTANTS.
+
+This project showcases architectural interests, academic achievements, design concepts, professional capabilities, and architectural consultancy.
+
+---
+
+About the Founder
+
+Name: Ian Mwiki Murugi
+Professional Identity: Architectural Designer
+Organization: ARCHADE CONSULTANTS
+
+Academic Background
+
+- Bachelor's Degree in Architecture – Completed.
+- Master's Degree in Architecture – Currently Pursuing.
+
+---
+
+About ARCHADE CONSULTANTS
+
+ARCHADE CONSULTANTS is an architecture-focused brand built around creativity, functionality, innovation, and thoughtful design.
+
+Our vision is to explore architectural solutions that create meaningful spaces and improve the built environment.
+
+---
+
+Website Features
+
+- Modern and responsive design.
+- Professional introduction and biography.
+- Academic qualifications.
+- Architectural project gallery.
+- Architectural design services.
+- Technical skills and software expertise.
+- Instagram integration.
+- Contact section.
+- Mobile-friendly navigation.
+
+---
+
+Technologies Used
+
+Technology| Purpose
+HTML5| Website structure
+CSS3| Styling and responsive layout
+JavaScript| Interactive functionality
+Google Fonts| Typography
+GitHub Pages| Website hosting
+
+---
+
+Architectural Design Areas
+
+- Residential Architecture
+- Commercial Architecture
+- Institutional Architecture
+- Interior Design
+- Space Planning
+- 3D Architectural Visualization
+- Architectural Concept Development
+- Sustainable Design Research
+
+---
+
+Official Social Media
+
+Instagram: "@archade_consultants" (https://www.instagram.com/archade_consultants/)
+
+---
+
+Website Deployment
+
+This portfolio is designed to be hosted using GitHub Pages.
+
+Live Website:
+https://YOUR-GITHUB-USERNAME.github.io/archade-consultants/
+
+---
+
+Project Structure
+
+archade-consultants/
+│
+├── index.html
+├── README.md
+│
+└── assets/
+    ├── images/
+    ├── projects/
+    └── documents/
+
+---
+
+Vision
+
+To explore architecture through innovative thinking, sustainable design, creativity, and a commitment to creating spaces that inspire.
+
+---
+
+© 2026 ARCHADE CONSULTANTS
+Founder: Ian Mwiki Murugi
+All Rights Reserved.
